@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.tenantmanagementsystemgroupa.DashboardFragment"
+        android:label="Dashboard">
+
+        <action
+            android:id="@+id/action_dashboard_to_add"
+            app:destination="@id/addTenantFragment" />
+
+        <action
+            android:id="@+id/action_dashboard_to_view"
+            app:destination="@id/viewTenantsFragment" />
+
+        <action
+            android:id="@+id/action_dashboard_to_settings"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addTenantFragment"
+        android:name="com.example.tenantmanagementsystemgroupa.AddTenantFragment"
+        android:label="Add Tenant">
+
+        <action
+            android:id="@+id/action_add_to_view"
+            app:destination="@id/viewTenantsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/viewTenantsFragment"
+        android:name="com.example.tenantmanagementsystemgroupa.ViewTenantsFragment"
+        android:label="View Tenants" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.tenantmanagementsystemgroupa.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>
